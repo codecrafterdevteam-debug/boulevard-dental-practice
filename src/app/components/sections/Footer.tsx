@@ -159,7 +159,7 @@ export function Footer() {
             <span className="inline-block py-1.5 text-white/35">
               Made with care by{" "}
               <a
-                href="https://zavaro.example"
+                href="https://github.com/zavaro-oss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/50 hover:text-white/80 transition-colors underline decoration-white/20 underline-offset-2"
